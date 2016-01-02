@@ -1,5 +1,5 @@
 **Intro**
-* [[About TrakHound]]
+* [[About TrakHound|Home]]
 
 **Client**
 * [[About|Client]]
