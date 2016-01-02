@@ -6,5 +6,6 @@
 * [[Installation]]
 * [[Setup]]
 * [[Plugins]]
-  * Dashboard
-  * Table Manager
+  * [[Dashboard]]
+  * [[Table Manager]]
+  * [[Status Data]]
