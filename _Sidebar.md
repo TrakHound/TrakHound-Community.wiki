@@ -6,4 +6,5 @@
 * [[Installation]]
 * [[Setup]]
 * [[Plugins]]
-
+  * Dashboard
+  * Table Manager
