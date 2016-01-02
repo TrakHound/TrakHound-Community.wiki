@@ -4,6 +4,7 @@
 **Client**
 * [[About|Client]]
 * [[Installation]]
+* [[Create User]]
 * [[Setup]]
 * [[Plugins]]
   * [[Dashboard]]
