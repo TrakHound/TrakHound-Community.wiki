@@ -16,3 +16,8 @@
 * [[Installation]]
 * [[Setup]]
 * [[Plugins]]
+
+**Device Manager**
+* [[Add Device]]
+* [[Remove Device]]
+* [[Share Device]]
