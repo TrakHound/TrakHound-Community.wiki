@@ -1,4 +1,3 @@
-##Client
 TrakHound Client is a Windows application and is used to view the data that was processed and stored by the server. The client's core only manages the pages, updates, etc. and all of the data related pages are plugins. Preinstalled plugins include Dashboard, Device Compare, Table Manager, and Status Data. These provide the tools necessary to monitor current basic device / production data.
 
 Plugins for further analysis of the data such as reporting, graphing, alerts, etc. can be downloaded from our web site.
