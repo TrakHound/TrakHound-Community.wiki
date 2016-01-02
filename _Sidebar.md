@@ -9,3 +9,9 @@
   * [[Dashboard]]
   * [[Table Manager]]
   * [[Status Data]]
+
+**Server**
+* [[About|Server]]
+* [[Installation]]
+* [[Setup]]
+* [[Plugins]]
