@@ -2,7 +2,7 @@
 * [[About TrakHound]]
 
 **Client**
-* [[Getting started (3.x)|Getting-started]]
+* [[Getting started (3.x)|Client]]
 * [[Getting started (4.x)]]
 * [[Redis URI and connection details]]
 * [[Migration from 3.x to 4.x]]
