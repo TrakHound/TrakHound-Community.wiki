@@ -3,4 +3,4 @@ Dashboard is used to host any plugins that provide an overview of the status of 
 Each "child" plugin is listed on the side panel where it can be easily switched to.
 </p>
 
-<img src="http://www.feenux.com/github/images/wiki/client/dashboard/dashboard_01.png"/>
+<img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_dashboard_01.png"/>
