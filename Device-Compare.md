@@ -33,7 +33,7 @@ The header changes to **Green** when the device's Production Generated Event is 
 
 <h3>Production Status Times</h3>
 <p>
-Times are shown as a list of all of the Production Status Generated Event values configured. Times are shown for the current shift.
+Times are shown as a list of all of the Production Status Generated Event values configured. Times are shown for the current shift. The current Production Status is highlighted.
 </p>
 
 <img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_productionstatustimes_01.png"/>
