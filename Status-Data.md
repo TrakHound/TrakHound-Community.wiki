@@ -1,0 +1,1 @@
+Status Data is used to retrieve data from each device's database and then pass that data to each of the client plugins. The data retrieved is for the current shift only so any plugin that just needs that information can use this data instead of each plugin needing to communicate with the database(s).
