@@ -16,7 +16,7 @@ Below are the steps to install:
 
 <img src="http://feenux.com/github/images/client_installation_03.png"/>
 
-<h4>4. If using Windows 7, you may need to click <b>Yes</b> in the UAC dialog asking for administrator priveleges</h4>
+<h4>4. If using Windows 7 or newer, you may need to click <b>Yes</b> in the UAC dialog asking for administrator priveleges</h4>
 
 <img src="http://feenux.com/github/images/client_installation_uac_01.png"/>
 
