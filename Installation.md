@@ -4,7 +4,7 @@ TrakHound Client installs as a Windows application just like most other software
 
 ![Client Installation] (http://feenux.com/github/images/client_installation_01.png)
 
-#### 2. After reading the license agreement and accepting the terms, click the **next** button
+#### 2. After reading the license agreement and accepting the terms (standard GPLv3 license), click the **next** button
 
 ![Client Installation] (http://feenux.com/github/images/client_installation_02.png)
 
