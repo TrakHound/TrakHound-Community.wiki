@@ -16,15 +16,15 @@ The header changes to **Green** when the device's Production Generated Event is 
 
 <div align="center">
   <div>
-    <img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_header_production_02.png"/>
-    <img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_header_alert_02.png"/>
+    <img width="300" src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_header_production_02.png"/>
+    <img width="300" src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_header_alert_02.png"/>
   </div>
 </div>
 
 <div align="center">
   <div>
-    <img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_header_production_03.png"/>
-    <img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_header_alert_03.png"/>
+    <img width="300" src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_header_production_03.png"/>
+    <img width="300" src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_header_alert_03.png"/>
   </div>
 </div>
 
