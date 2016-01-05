@@ -17,8 +17,13 @@
   * Server
   	 * [[About|Server]]
   	 * [[Installation|Server Installation]]
-  	 * [[Setup]]
+  	 * [[Setup|Server Setup]]
   	 * [[Plugins]]
+           * [[Instance Table]]
+           * [[Generated Data]]
+           * [[Shifts Table]]
+           * [[Cycles]]
+           * [[OEE]]
   
   * Device Manager
   	 * [[Add Device]]
