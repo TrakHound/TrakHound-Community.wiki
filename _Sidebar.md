@@ -8,6 +8,7 @@
 * [[Setup]]
 * Plugins
   * [[Dashboard]]
+    * [[Device Compare]]
   * [[Table Manager]]
   * [[Status Data]]
 
