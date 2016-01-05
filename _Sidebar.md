@@ -1,9 +1,9 @@
-*Intro
+* Intro
   * [[About TrakHound|Home]]
 
-*Usage
+* Usage
 
-  *Client
+  * Client
   	 * [[About|Client]]
   	 * [[Installation]]
   	 * [[Create User]]
@@ -14,13 +14,13 @@
   	 * [[Table Manager]]
   	 * [[Status Data]]
   
-  *Server
+  * Server
   	 * [[About|Server]]
   	 * [[Installation]]
   	 * [[Setup]]
   	 * [[Plugins]]
   
-  *Device Manager
+  * Device Manager
   	 * [[Add Device]]
   	 * [[Remove Device]]
   	 * [[Share Device]]
