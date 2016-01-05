@@ -9,10 +9,10 @@
   	 * [[Create User]]
   	 * [[Setup]]
   	 * Plugins
-  	 * [[Dashboard]]
+  	   * [[Dashboard]]
   	     * [[Device Compare]]
-  	 * [[Table Manager]]
-  	 * [[Status Data]]
+  	   * [[Table Manager]]
+  	   * [[Status Data]]
   
   * Server
   	 * [[About|Server]]
