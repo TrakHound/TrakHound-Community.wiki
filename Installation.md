@@ -3,6 +3,8 @@ TrakHound Client installs as a Windows application just like most other software
 #### 1. **Open** the client's installation (.exe) file
 
 ![Client Installation] (http://feenux.com/github/images/client_installation_01.png)
+<!--#include virtual="http://www.feenux.com/trakhound/v3/about/wiki/client-installation.html" -->
+
 
 #### 2. After reading the license agreement and accepting the terms (standard GPLv3 license), click the **next** button
 
