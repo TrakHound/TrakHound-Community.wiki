@@ -1,3 +1,3 @@
 
-<!--#include virtual="http://www.feenux.com/trakhound/v3/about/wiki/client-installation.html" -->
+<!--#include virtual="http://feenux.com/trakhound/v3/about/header.html" -->
 
