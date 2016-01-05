@@ -1,24 +1,26 @@
 **Intro**
 * [[About TrakHound|Home]]
 
-**Client**
-* [[About|Client]]
-* [[Installation]]
-* [[Create User]]
-* [[Setup]]
-* Plugins
-  * [[Dashboard]]
-    * [[Device Compare]]
-  * [[Table Manager]]
-  * [[Status Data]]
+  **Usage / Info
 
-**Server**
-* [[About|Server]]
-* [[Installation]]
-* [[Setup]]
-* [[Plugins]]
+	**Client**
+	* [[About|Client]]
+	* [[Installation]]
+	* [[Create User]]
+	* [[Setup]]
+	* Plugins
+	  * [[Dashboard]]
+		* [[Device Compare]]
+	  * [[Table Manager]]
+	  * [[Status Data]]
 
-**Device Manager**
-* [[Add Device]]
-* [[Remove Device]]
-* [[Share Device]]
+	**Server**
+	* [[About|Server]]
+	* [[Installation]]
+	* [[Setup]]
+	* [[Plugins]]
+
+	**Device Manager**
+	* [[Add Device]]
+	* [[Remove Device]]
+	* [[Share Device]]
