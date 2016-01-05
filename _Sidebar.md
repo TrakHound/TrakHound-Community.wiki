@@ -5,9 +5,9 @@
 
   * Client
   	 * [[About|Client]]
-  	 * [[Installation]]
-  	 * [[Create User]]
-  	 * [[Setup]]
+  	 * [[Installation|Client Installation]]
+  	 * [[Create User|Client Create User]]
+  	 * [[Setup|Client Setup]]
   	 * Plugins
   	   * [[Dashboard]]
   	     * [[Device Compare]]
@@ -16,7 +16,7 @@
   
   * Server
   	 * [[About|Server]]
-  	 * [[Installation]]
+  	 * [[Installation|Server Installation]]
   	 * [[Setup]]
   	 * [[Plugins]]
   
