@@ -6,7 +6,7 @@
 * [[Installation]]
 * [[Create User]]
 * [[Setup]]
-* [[Plugins]]
+* Plugins
   * [[Dashboard]]
   * [[Table Manager]]
   * [[Status Data]]
