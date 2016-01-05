@@ -52,7 +52,7 @@ Value shown is the average oee for the current shift. Indicators also show what 
 Value shown is the oee for the current shift segment (for example: 9:00 to 10:00) This can be used along with Average Shift OEE to see if this current segment/hour is more or less productive than the last. Indicators also show what the trend is (up or down).
 </p>
 
-<img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_segmenttoee_01.png"/>
+<img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_segmentoee_01.png"/>
 
 
 <h3>OEE Timeline</h3>
