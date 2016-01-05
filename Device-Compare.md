@@ -7,10 +7,26 @@ Device Compare is used to give a simple overview of production and device data f
 * Header
 The header changes to **Green** when the device's Production Generated Event is equal to *true* and changes to **Red** when the device's alert Generated Event is equal to *true*. The header also shows the Manufacturer Logo and the Device Image so device's can easily be identified.
 
-<img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_header_production_01.png"/>
-<img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_header_alert_01.png"/>
-<img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_header_production_02.png"/>
-<img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_header_alert_02.png"/>
-<img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_header_production_03.png"/>
-<img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_header_alert_03.png"/>
+<div align="center">
+  <div>
+    <img src="http://www.feenux.com/github/images/wiki/client/dashboar/client_devicecompare_header_production_01.png"/>
+    <img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_header_alert_01.png"/>
+  </div>
+</div>
+
+<div align="center">
+  <div>
+    <img src="http://www.feenux.com/github/images/wiki/client/dashboar/client_devicecompare_header_production_02.png"/>
+    <img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_header_alert_02.png"/>
+  </div>
+</div>
+
+<div align="center">
+  <div>
+    <img src="http://www.feenux.com/github/images/wiki/client/dashboar/client_devicecompare_header_production_03.png"/>
+    <img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_header_alert_03.png"/>
+  </div>
+</div>
+
+
 
