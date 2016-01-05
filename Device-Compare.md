@@ -28,5 +28,58 @@ The header changes to **Green** when the device's Production Generated Event is 
   </div>
 </div>
 
+* Production Status Times
+Times are shown as a list of all of the Production Status Generated Event values configured. Times are shown for the current shift.
+
+<img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_productionstatustimes_01.png"/>
+
+* Average Shift OEE
+Value shown is the average oee for the current shift. Indicators also show what the trend is (up or down).
+
+<img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_shiftoee_01.png"/>
+
+* Shift Segment OEE
+Value shown is the oee for the current shift segment (for example: 9:00 to 10:00) This can be used along with Average Shift OEE to see if this current segment/hour is more or less productive than the last. Indicators also show what the trend is (up or down).
+
+<img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_segmenttoee_01.png"/>
+
+* OEE Timeline
+Graphical display of the OEE values per shift segment for the current shift. The user can hover over each bar to show what the segment times are and what the OEE was for that segment.
+
+<img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_oeetimeline_01.png"/>
 
 
+* Program Name
+The device's current program name is displayed.
+
+<img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_program_01.png"/>
+
+
+* Overrides
+Override values for Feedrate, Rapidrate, and Spindle Speed are shown as a percentage. A graphical meter is shown to quickly determine whether the override value is in the 0, 1-25%, 25-50%, 50-75%, 75-99% or 100% range.
+
+<img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_override_01.png"/>
+
+
+* Controller Mode
+The device's controller mode is displayed and the indicator turns **Green** if the controller mode is equal to "AUTOMATIC".
+
+<img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_controllermode_01.png"/>
+
+
+* Execution Mode
+The device's execution mode is displayed and the indicator turns **Green** if the execution mode is equal to "ACTIVE".
+
+<img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_execution_01.png"/>
+
+
+* Emergency Stop
+The device's emergency stop status is displayed and the indicator turns **Green** if the emergency stop is equal to "ARMED" and turns **Red** if equal to "TRIGGERED".
+
+<img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_emergencystop_01.png"/>
+
+
+* Shift Display
+The device's current shift information is displayed with the shift progress and each shift segment's progress displayed. This can be useful for managing devices in different timezones or multiple plants with different shift schedules.
+
+<img src="http://www.feenux.com/github/images/wiki/client/dashboard/client_devicecompare_shiftdisplay_01.png"/>
