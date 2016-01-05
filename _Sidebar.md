@@ -1,7 +1,7 @@
 *Intro
   * [[About TrakHound|Home]]
 
-*Usage / Info
+*Usage
 
   *Client
   	 * [[About|Client]]
