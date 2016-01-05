@@ -11,7 +11,3 @@ A user account is used to store devices so that they can be accessed and managed
 #### 3. Click on the **Create Account** button
 
 ![Client Login - Click Create Account Button] (http://feenux.com/github/images/client_login_createuser_03.png)
-
-#### 4. Click on the **MTConnect Demo Agent** and click the **Add** button
-
-![Client Login - Add Device] (http://feenux.com/github/images/client_login_createuser_05.png)
