@@ -4,7 +4,7 @@ TrakHound user accounts are free to create and only require a username and passw
 To create a user account follow the steps below:
 </p>
 
-<h4>1. Click the **Login** button at the top of the screen and click the Create Account button</h4>
+<h4>1. Click the Login button at the top of the screen and click the Create Account button</h4>
 
 <img src="http://feenux.com/github/images/client_login_createuser_01.png"/>
 
