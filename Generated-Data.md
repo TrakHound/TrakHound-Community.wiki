@@ -8,6 +8,6 @@ Snapshot data is data that represents the current status of the device. This is 
 
 Generated Events are events that are triggered by one or more MTConnect data item. Each event contains a configurable number of possible values and a default value. Each value contains triggers that are the conditions to make the value true. An example of a Generated Event is Production Status which would represent the general status of a device in terms of whether it is in an alert, idle, or full production state. 
 
-<img height="150" src="http://www.feenux.com/github/images/wiki/server/generateddata/server_generateddata_01.png"/>
-<img height="150" src="http://www.feenux.com/github/images/wiki/server/generateddata/server_generateddata_02.png"/>
+<img height="120" src="http://www.feenux.com/github/images/wiki/server/generateddata/server_generateddata_01.png"/>
+<img height="120" src="http://www.feenux.com/github/images/wiki/server/generateddata/server_generateddata_02.png"/>
 <img src="http://www.feenux.com/github/images/wiki/server/generateddata/server_generateddata_03.png"/>
