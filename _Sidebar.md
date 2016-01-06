@@ -18,7 +18,7 @@
   	 * [[About|Server]]
   	 * [[Installation|Server Installation]]
   	 * [[Setup|Server Setup]]
-  	 * [[Plugins]]
+  	 * Plugins
            * [[Instance Table]]
            * [[Generated Data]]
            * [[Shifts Table]]
