@@ -10,4 +10,4 @@ Generated Events are events that are triggered by one or more MTConnect data ite
 
 <img height="120" src="http://www.feenux.com/github/images/wiki/server/generateddata/server_generateddata_01.png"/>
 <img height="120" src="http://www.feenux.com/github/images/wiki/server/generateddata/server_generateddata_02.png"/>
-<img src="http://www.feenux.com/github/images/wiki/server/generateddata/server_generateddata_03.png"/>
+<img height="120" src="http://www.feenux.com/github/images/wiki/server/generateddata/server_generateddata_03.png"/>
