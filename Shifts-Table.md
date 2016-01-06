@@ -1,0 +1,3 @@
+The Shifts Table server plugin is used to track data based on configurable shifts. An example would be configuring a "1st Shift" and a "2nd Shift". Each shift can have break times defined so that they can be differentiated between normal "work" time. Each shift is broken up into shift segments which is usually by hour and takes break times into account. A table is created in the device's database and it contains a row for each shift segment which holds data for how long each Generated Event had which value during that segment.
+
+<img src="http://www.feenux.com/github/images/wiki/server/shiftstable/server_shiftstable_01.png"/>
