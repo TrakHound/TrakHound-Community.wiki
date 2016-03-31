@@ -3,15 +3,15 @@ Plugins can communicate with each other using the SendData Event and GetSentData
 
 ```c#
 public class EventData
-    {
-        public string Id { get; set; }
+{
+	public string Id { get; set; }
 
-        public object Data01 { get; set; }
-        public object Data02 { get; set; }
-        public object Data03 { get; set; }
-        public object Data04 { get; set; }
-        public object Data05 { get; set; }
-    }
+	public object Data01 { get; set; }
+	public object Data02 { get; set; }
+	public object Data03 { get; set; }
+	public object Data04 { get; set; }
+	public object Data05 { get; set; }
+}
 ```
 
 The Id is used to identify the 'event' such as 'mtconnect_probe' is sent from the TH_MTConnect Server Plugin containing data returned from a Probe request.
@@ -26,17 +26,27 @@ MTConnect Probe Data sent from TH_MTConnect.Plugin.MTConnect.SendProbeData().
 
 ```c#
  private void SendProbeData(TH_MTConnect.Components.ReturnData returnData, TH_Configuration.Configuration config)
-        {
-            if (returnData != null)
-            {
-                var data = new EventData();
-                data.Id = "MTConnect_Probe";
-                data.Data01 = config;
-                data.Data02 = returnData;
+{
+	if (returnData != null)
+	{
+		var data = new EventData();
+		data.Id = "MTConnect_Probe";
+		data.Data01 = config;
+		data.Data02 = returnData;
 
-                if (SendData != null) SendData(data);
-            }
-        }
+		if (SendData != null) SendData(data);
+	}
+}
+```
+
+###Example 2:
+TrakHound Client sending 'DevicesLoaded' message to plugins.
+
+```c#
+// Send message to plugins that Devices have been loaded
+var data = new EventData();
+data.Id = "DevicesLoaded";
+if (SendData != null) SendData(data);
 ```
 
 
