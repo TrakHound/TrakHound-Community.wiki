@@ -33,6 +33,8 @@
 * Development
   * Plugins
     * [[EventData|Plugin Development EventData]]
-    * [[Client|Plugin Development Client Home]]
+    * [[Client|Client Plugin Development - Home]]
+      * [[Interface|Client Plugin Development - Interface]]
+      * [[Template|Client Plugin Development - Template]]
     * [[Server|Plugin Development Server Home]]
     * [[Database|Plugin Development Database Home]]
