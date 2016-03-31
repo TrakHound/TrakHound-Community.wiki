@@ -3,6 +3,8 @@ TrakHound Client uses plugins to display device data as well as perform other ta
 
 Client plugins MUST inherit the TH_Plugins.IClientPlugin interface and MUST contain all of the interface's members.
 
+The IClientPlugin interface is below:
+
 ```c#
 /// <summary>
 /// This is the interface for writing Plugins for TrakHound-Client. 
