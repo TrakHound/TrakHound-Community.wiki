@@ -32,6 +32,6 @@
 
 * Development
   * Plugins
-    * [[Client]]
-    * [[Server]]
-    * [[Database]]
+    * [[Development|Client]]
+    * [[Development|Server]]
+    * [[Development|Database]]
