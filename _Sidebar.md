@@ -29,3 +29,9 @@
   	 * [[Add Device]]
   	 * [[Remove Device]]
   	 * [[Share Device]]
+
+* Development
+  * Plugins
+    * [[Client]]
+    * [[Server]]
+    * [[Database]]
